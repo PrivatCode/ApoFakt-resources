@@ -15,8 +15,8 @@ navigation:
   - name: Release Notes
     link: ./release_notes
     sublist:
-      - name: - Verpflichtende Version
-        link: ./release_notes#--verpflichtende-version
+      - name: Verpflichtende Version
+        link: ./release_notes#verpflichtende-version
       - name: v5.5.0.0 und ConnectX 2.2.0.0 (öff. 29.09.2026)
         link: ./release_notes#version-5500-und-connectx-2200-öff-29092026
       - name: v5.4.9.0 und ConnectX 2.1.8.0 (öff. am 16.06.2026)

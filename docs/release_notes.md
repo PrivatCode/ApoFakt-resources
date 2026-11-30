@@ -1,4 +1,4 @@
-# - Verpflichtende Version
+# Verpflichtende Version
 
 # Version 5.5.0.0 und ConnectX 2.2.0.0 (öff. 29.09.2026)
 
