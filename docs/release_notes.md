@@ -1,3 +1,5 @@
+# - Verpflichtende Version
+
 # Version 5.5.0.0 und ConnectX 2.2.0.0 (öff. 29.09.2026)
 
 ## Hotfix 5.5.0.2 und ConnectX 2.2.2.0 (öff. am 25.11.2026)
