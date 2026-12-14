@@ -2,6 +2,33 @@
 
 # Version 5.5.0.0 und ConnectX 2.2.0.0 (öff. 29.09.2026)
 
+## Hotfix 5.5.0.3 und ConnectX 2.2.4.0 (öff. am 14.12.2026)
+
+### eRezept / eVerordnungen
+
+[x] #3355 - Einrichtung fehlender führender Nullen bei der PZN auf dem rosa Rezept/Dispensierung.
+[x] #3356 - Deaktivierung der Checkbox von RED-Verordnungsmodul beim Taxieren eines E-Rezeptes, das bereits vorhanden ist, in Neues Rezept/eVerordnungen.
+[x] #3476 - Einrichtung eines neuen Reiters 'Verlauf' in den eVerordnungen.
+[x] #3522 - Entfernung des Hinweises: 'ein elektronisches Rezept gefunden' in Neues Rezept/eVerordnungen.
+[x] #3536 - Farbige Markierung des ASV-Kennzeichens/ASV-Teamnummer sowie ASV-Fachgruppennummer auf dem rosa Rezept und Einrichtung eines neuen Filters für ASV-E-Rezepte (VertragsKNZ=1) in den eVerordnungen.
+[x] #3540 - Prüfung des Abgabedatums (vor 01.01.2020) und der Rezepturanzahl auf dem AMG-Rezept im Bereich E-Rezept in Neues Rezept/Zyto-Schnittstelle.
+[x] #3553 - Einrichtung einer neuen Spalte 'Fehlermeldung' in den Ausstehenden Rezeptabrufen.
+
+### ApoFAKT
+
+[x] #3190 - Eingabe der PZN-Substitutionen mit Zeitfenstern.
+[x] #3384 - Einrichtung eines neuen Buttons (eines roten Kreuzchens) zum Löschen einer Organisationseinheit in Neues Rezept.
+[x] #3417 - Eingabe der Formel-Variablen mit den Zeitfenstern in Bezug auf neue Arbeitspreise?.
+[x] #3446 - Verhinderung des Löschens/Hinzufügens von Zusatzattributen ab Status 'WARTET AUF ÜBERTRAGUNG' in Neues Rezept.
+[x] #3517 - Korrektur des Schreibfehlers: "Taxierungsformel" & "Zuzahlungsformel" in den Musterrezepturen.
+[x] #3538 - Sperrung der Übertragung von FAM aus den eigenen Artikelstammdaten als SOKs über RED-Schnittstelle in Neues Rezept.
+[x] #3558 - Export der MG-Preisliste aus dem externen Artikelstamm. 
+[x] #3564 - Kennzeichnung der Verwürfe als Icon in Neues Rezept - Reiter Verlauf. 
+[x] #3571 - Korrektur bei der aufgepoppten Warnung über Abweichungen bei der Substitution in Neues Rezept. 
+[x] #3579 - Entfernung fehlerhafter Logdatei im Verlauf nach dem Storno und dem Löschen der Verknüpfung eines E-Rezeptes (RED-Schnittstelle) in Neues Rezept.
+[x] #3582 - Einrichtung einer neue Spalte 'Ausstellungsdatum' in Neues Rezept. 
+[x] #3588 - Korrektur der Berechnung des Preisvergleich Arbeitspreises.
+
 ## Hotfix 5.5.0.2 und ConnectX 2.2.2.0 (öff. am 25.11.2026)
 
 ### eRezept / eVerordnungen
