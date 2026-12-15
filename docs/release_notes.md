@@ -10,15 +10,15 @@
 - [x] __#3356__ - Deaktivierung der Checkbox von RED-Verordnungsmodul beim Taxieren eines E-Rezeptes, das bereits vorhanden ist, in Neues Rezept/eVerordnungen.
 - [x] __#3476__ - Einrichtung eines neuen Reiters 'Verlauf' in den eVerordnungen.
 - [x] __#3522__ - Entfernung des Hinweises: 'ein elektronisches Rezept gefunden' in Neues Rezept/eVerordnungen.
-- [x] __#3536__ - Farbige Markierung des ASV-Kennzeichens/ASV-Teamnummer sowie ASV-Fachgruppennummer auf dem rosa Rezept und Einrichtung eines neuen Filters für ASV-E-Rezepte (VertragsKNZ=1) in den eVerordnungen.
-- [x] __#3540__ - Prüfung des Abgabedatums vor 01.01.2020 und der Rezepturanzahl auf dem AMG-Rezept im Bereich E-Rezept in Neues Rezept/Zyto-Schnittstelle.
+- [x] __#3536__ - Farbige Markierung von ASV-Kennzeichen/ASV-Teamnummer sowie ASV-Fachgruppennummer auf dem rosa Rezept und Einrichtung eines neuen Filters für ASV-E-Rezepte (VertragsKNZ=1) in den eVerordnungen.
+- [x] __#3540__ - Prüfung des Abgabedatums vor 01.01.2000 und der Rezepturanzahl auf dem AMG-Rezept im Bereich E-Rezept in Neues Rezept/Zyto-Schnittstelle.
 - [x] __#3553__ - Einrichtung einer neuen Spalte 'Fehlermeldung' in den Ausstehenden Rezeptabrufen.
 
 ### ApoFAKT
 
 - [x] __#3190__ - Eingabe der PZN-Substitutionen mit Zeitfenstern.
 - [x] __#3384__ - Einrichtung eines neuen Buttons (eines roten Kreuzchens) zum Löschen einer Organisationseinheit in Neues Rezept.
-- [x] __#3417__ - Eingabe der Formel-Variablen mit den Zeitfenstern in Bezug auf neue Arbeitspreise?.
+- [x] __#3417__ - Eingabe der Formel-Variablen mit den Zeitfenstern in Bezug auf neue Arbeitspreise.
 - [x] __#3446__ - Verhinderung des Löschens/Hinzufügens von Zusatzattributen ab Status 'WARTET AUF ÜBERTRAGUNG' in Neues Rezept.
 - [x] __#3517__ - Korrektur des Schreibfehlers: "Taxierungsformel" & "Zuzahlungsformel" in den Musterrezepturen.
 - [x] __#3538__ - Sperrung der Übertragung von FAM aus den eigenen Artikelstammdaten als SOKs über RED-Schnittstelle in Neues Rezept.
@@ -26,8 +26,10 @@
 - [x] __#3564__ - Kennzeichnung der Verwürfe als Icon in Neues Rezept - Reiter Verlauf. 
 - [x] __#3571__ - Korrektur bei der aufgepoppten Warnung über Abweichungen bei der Substitution in Neues Rezept. 
 - [x] __#3579__ - Entfernung fehlerhafter Logdatei im Verlauf nach dem Storno und dem Löschen der Verknüpfung eines E-Rezeptes (RED-Schnittstelle) in Neues Rezept.
-- [x] __#3582__ - Einrichtung einer neue Spalte 'Ausstellungsdatum' in Neues Rezept. 
+- [x] __#3582__ - Einrichtung einer neuen Spalte 'Ausstellungsdatum' in Neues Rezept. 
 - [x] __#3588__ - Korrektur der Berechnung des Preisvergleich Arbeitspreises.
+
+Hinweis: Bei dem Update auf ApoFAKT-Version 5.5.0.3 bitte passende ConnectX-Version 2.2.4.0 installieren.
 
 ## Hotfix 5.5.0.2 und ConnectX 2.2.2.0 (öff. am 25.11.2026)
 
